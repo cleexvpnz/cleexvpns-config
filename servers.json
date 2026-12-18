@@ -1,0 +1,6 @@
+[
+  {
+    "name": "🇳🇱 netherland",
+    "config": "vless://7a376f09-4dd4-45ec-9648-188acf458f88@45.15.185.160:443?encryption=mlkem768x25519plus.native.0rtt.oVWXKybcThv-nObQhgdKLDcmOi3xoikaGONi2-2jrT8&security=none&type=tcp&headerType=none#%F0%9F%87%B3%F0%9F%87%B1"
+  }
+]
